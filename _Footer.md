@@ -1,4 +1,3 @@
-Crafted by Admin KCV 2021 👩‍💻💡👨‍💻
 {
   "nbformat": 4,
   "nbformat_minor": 0,
