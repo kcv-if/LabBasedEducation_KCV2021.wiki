@@ -17,11 +17,12 @@
 
 ## Minggu 3
 
-* [Preprocessing](https://github.com/kcv-if/LabBasedEducation_KCV2021)
-* [...](https://github.com/kcv-if/LabBasedEducation_KCV2021)
+* [Preprocessing-1](https://github.com/kcv-if/LabBasedEducation_KCV2021)
+* [Preprocessing-2](https://github.com/kcv-if/LabBasedEducation_KCV2021)
+* [Final Project](https://github.com/kcv-if/LabBasedEducation_KCV2021)
 
 ## Minggu 4
 
-* [...](https://github.com/kcv-if/LabBasedEducation_KCV2021)
+* [Demo](https://github.com/kcv-if/LabBasedEducation_KCV2021)
 
 
