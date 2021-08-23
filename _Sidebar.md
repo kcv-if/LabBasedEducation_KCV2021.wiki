@@ -13,10 +13,11 @@
 * [Intro to ML](https://github.com/kcv-if/LabBasedEducation_KCV2021)
 * [Supervised Learning](https://github.com/kcv-if/LabBasedEducation_KCV2021)
 * [Unsupervised Learning](https://github.com/kcv-if/LabBasedEducation_KCV2021)
-* [Preprocessing](https://github.com/kcv-if/LabBasedEducation_KCV2021)
+* [Evaluation Metrics](https://github.com/kcv-if/LabBasedEducation_KCV2021)
 
 ## Minggu 3
 
+* [Preprocessing](https://github.com/kcv-if/LabBasedEducation_KCV2021)
 * [...](https://github.com/kcv-if/LabBasedEducation_KCV2021)
 
 ## Minggu 4
