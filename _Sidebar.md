@@ -6,7 +6,6 @@
 
 * [Dasar Python](https://github.com/kcv-if/LabBasedEducation_KCV2021/wiki/Dasar-Python)
 * [Python Libraries](https://github.com/kcv-if/LabBasedEducation_KCV2021/wiki/Python-Libraries)
-* [Mini Project](https://github.com/kcv-if/LabBasedEducation_KCV2021/wiki/Mini-Project)
 
 ## Minggu 2
 
