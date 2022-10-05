@@ -1,6 +1,6 @@
 # Side Bar
 
-* [Home](https://github.com/kcv-if/LabBasedEducation_KCV2021/wiki/)
+* [Home](https://github.com/kcv-if/LabBasedEducation_KCV2022/wiki/)
 
 ## Minggu 1
 
